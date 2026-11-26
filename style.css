@@ -1,0 +1,23 @@
+ h1 {
+        color: gold;
+    }
+
+    button {
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        background-color: crimson;
+        color: white;
+    }
+    body {
+        background-color: #1e1e2e;
+        color: white;
+        font-family: sans-serif;
+        text-align: center;
+        padding-top: 50px;
+    }
+    input {
+        padding: 10px;
+        border-radius: 8px;
+        border: none;
+    }
