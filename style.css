@@ -2,6 +2,9 @@
         color: gold;
     }
 
+    .btn-limpar {
+        background-color: #44475a;
+    }
     button {
         border: none;
         padding: 10px 20px;
@@ -13,11 +16,22 @@
         background-color: #1e1e2e;
         color: white;
         font-family: sans-serif;
-        text-align: center;
-        padding-top: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        
     }
     input {
         padding: 10px;
         border-radius: 8px;
         border: none;
+    }
+    .cartao {
+        background-color: #313244;
+        padding: 40px;
+        border-radius: 16px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
     }

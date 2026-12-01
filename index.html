@@ -2,14 +2,17 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<h1>Kt Marxiano</h1>
-<p>Antes tarde do que nunca com programação</p>
-
-<input id="campoNome" placeholder="Digite o nome" onkeydown="verificarTecla(event)">
-<button onclick="hello()">Contato</button>
-
-<p id="mensagem"></p>
-
-<script src="script.js"></script>
+    <div class="cartao">
+        <h1>Kt Marxiano</h1>
+        <p>Antes tarde do que nunca com programação</p>
+        
+        <input id="campoNome" placeholder="Digite o nome" onkeydown="verificarTecla(event)">
+        <button onclick="hello()">Contato</button>
+        <button class="btn-limpar" onclick="limparHistorico()">Limpar</button>
+        
+        <p id="mensagem"></p>
+        <p id="listaVisitantes"></p>
+    </div>
+    
+    <script src="script.js"></script>
 </body>
